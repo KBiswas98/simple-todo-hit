@@ -2,6 +2,17 @@
 
 A modern, feature-rich todo application built with React, TypeScript, and Vite. This app provides an intuitive interface for managing tasks with status tracking, search, filtering, and local storage persistence.
 
+## IMAGES
+<img width="458" height="881" alt="Screenshot 2026-01-31 at 5 31 47 PM" src="https://github.com/user-attachments/assets/e4dcaaaa-c5e3-45a3-9bef-37ef8006b51f" />
+<img width="458" height="882" alt="Screenshot 2026-01-31 at 5 33 16 PM" src="https://github.com/user-attachments/assets/d3780e2c-f10c-4f0f-9058-7998d5a8f6ff" />
+<img width="456" height="879" alt="Screenshot 2026-01-31 at 5 32 20 PM" src="https://github.com/user-attachments/assets/7551f345-f82d-41d9-b313-9dfee2b700a0" />
+<img width="454" height="878" alt="Screenshot 2026-01-31 at 5 32 03 PM" src="https://github.com/user-attachments/assets/2439d739-3da6-4531-8668-98f572ae4ff4" />
+<img width="456" height="877" alt="Screenshot 2026-01-31 at 5 32 34 PM" src="https://github.com/user-attachments/assets/2d94ca07-4453-4a2e-96d5-3aff196c89d9" />
+<img width="456" height="880" alt="Screenshot 2026-01-31 at 5 32 58 PM" src="https://github.com/user-attachments/assets/8549923a-7a22-4635-8cb7-784afe370097" />
+
+
+
+
 ## 🚀 Features
 
 ### Core Functionality
